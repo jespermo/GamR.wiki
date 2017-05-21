@@ -1,6 +1,3 @@
-# GamR
-
-
 ## Krav
 ### Version 1:
 #### Spiller:
