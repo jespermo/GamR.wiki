@@ -18,6 +18,7 @@
 * Man skal kunne se alle spil i en session samt aggregeret score
 
 ### Version 2:
+* Basic authentication
 * Man skal kunne angive en melding samt resultat på et spil
 * Man skal kunne vise statistik på spil på arbitrær gruppering (more to come)
 
